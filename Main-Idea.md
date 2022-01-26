@@ -1,0 +1,1 @@
+This application was created to help developers prepare for interview
