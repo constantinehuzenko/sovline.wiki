@@ -1,0 +1,1 @@
+When you push on `main` you will deploy everything automatically 
